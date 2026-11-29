@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-10-30",
-      "voice": "none",
-      "cta": "4-request",
-      "shape": "single-breach",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "DHS Icepick leak: 41,000 employee identities, takedown as workflow"
-    },
-    {
       "date": "2026-10-31",
       "voice": "none",
       "cta": "3-practical-challenge",
@@ -269,6 +260,15 @@
       "image_type": "unsplash",
       "queued": true,
       "topic": "US Air Force Cloud One breach \u2014 attackers reached the platform control plane"
+    },
+    {
+      "date": "2026-11-29",
+      "voice": "technical-diving",
+      "cta": "2-prediction",
+      "shape": "ai-risk",
+      "image_type": "statcard-stat",
+      "queued": true,
+      "topic": "AI crypto bombshell may collapse PQC migration timeline"
     }
   ]
 }
