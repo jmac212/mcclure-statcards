@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-10-31",
-      "voice": "none",
-      "cta": "3-practical-challenge",
-      "shape": "synthesis",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "China's Vapor Panda compromises 140 sensitive targets in 11 days using agentic AI (ARTEX framework)"
-    },
-    {
       "date": "2026-11-01",
       "voice": "army-aviation",
       "cta": "2-prediction",
@@ -269,6 +260,15 @@
       "image_type": "statcard-stat",
       "queued": true,
       "topic": "AI crypto bombshell may collapse PQC migration timeline"
+    },
+    {
+      "date": "2026-11-30",
+      "voice": "army-aviation",
+      "cta": "3-practical-challenge",
+      "shape": "other",
+      "image_type": "statcard-stat",
+      "queued": true,
+      "topic": "Cryptography Incident Review Group forms amid AI-crypto rumors"
     }
   ]
 }
