@@ -1,27 +1,27 @@
 {
-  "date": "2026-11-29",
-  "iso_timestamp": "2026-11-29T12:11:10.409441Z",
+  "date": "2026-11-30",
+  "iso_timestamp": "2026-11-30T12:15:03.285720Z",
   "status": "queued",
   "anchor": {
-    "topic": "AI crypto bombshell may collapse PQC migration timeline",
-    "source": "The Guardian",
-    "source_url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
-    "voice_marker": "technical-diving",
-    "cta_format": "2-prediction",
-    "shape": "ai-risk",
+    "topic": "Cryptography Incident Review Group forms amid AI-crypto rumors",
+    "source": "CyberScoop",
+    "source_url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+    "voice_marker": "army-aviation",
+    "cta_format": "3-practical-challenge",
+    "shape": "other",
     "image_type": "statcard-stat",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/11/anchor-20261129-ai-crypto-bombshell.png"
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/11/anchor-20261130-cirg-review.png"
   },
   "runner_up": {
-    "topic": "UK DWP cyber incident knocks pensions/benefits portal offline",
-    "source": "The Guardian",
-    "source_url": "https://www.theguardian.com/politics/2026/nov/27/dwp-cyber-incident-pensions-benefits-systems-offline",
+    "topic": "Train as you fight: government cyber readiness must be practiced",
+    "source": "CyberScoop",
+    "source_url": "https://cyberscoop.com/government-cyber-readiness-realistic-exercises/",
     "image_type": "unsplash",
-    "image_url": "https://images.unsplash.com/photo-1680992046626-418f7e910589?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjQzOTJ8MHwxfHNlYXJjaHwxfHxkYXJrJTIwc2VydmVyJTIwcm9vbXxlbnwwfHx8fDE3OTU5NTQxODd8MA&ixlib=rb-4.1.0&q=80&w=1080"
+    "image_url": "https://images.unsplash.com/photo-1580795479172-6c29db0fd7c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjQzOTJ8MHwxfHNlYXJjaHw0fHx0YWN0aWNhbCUyMG9wZXJhdGlvbnMlMjBjZW50ZXJ8ZW58MHx8fHwxNzk2MDQwODA2fDA&ixlib=rb-4.1.0&q=80&w=1080"
   },
   "queue_depth": {
-    "linkedin_days_out": 18.2,
-    "twitter_days_out": 15.1
+    "linkedin_days_out": 19.1,
+    "twitter_days_out": 16.1
   },
   "alert": null
 }
