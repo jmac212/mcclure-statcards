@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-01",
-      "voice": "army-aviation",
-      "cta": "2-prediction",
-      "shape": "geopolitics",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "Operation Blackout: public-private takedown of West Africa scam networks"
-    },
-    {
       "date": "2026-11-02",
       "voice": "broadcast",
       "cta": "5-war-story",
@@ -269,6 +260,15 @@
       "image_type": "statcard-stat",
       "queued": true,
       "topic": "Cryptography Incident Review Group forms amid AI-crypto rumors"
+    },
+    {
+      "date": "2026-12-01",
+      "voice": "none",
+      "cta": "1-peer-question",
+      "shape": "synthesis",
+      "image_type": "statcard-stat",
+      "queued": true,
+      "topic": "Q3 2026 vulnerability landscape: AI accelerated discovery outpaces vendor patch cycles"
     }
   ]
 }
