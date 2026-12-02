@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-02",
-      "voice": "broadcast",
-      "cta": "5-war-story",
-      "shape": "vulnerability",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "Apache Struts2 OGNL Sandbox Escape (public PoC, no patch)"
-    },
-    {
       "date": "2026-11-03",
       "voice": "army-aviation",
       "cta": "1-peer-question",
@@ -269,6 +260,15 @@
       "image_type": "statcard-stat",
       "queued": true,
       "topic": "Q3 2026 vulnerability landscape: AI accelerated discovery outpaces vendor patch cycles"
+    },
+    {
+      "date": "2026-12-02",
+      "voice": "army-aviation",
+      "cta": "5-war-story",
+      "shape": "leadership-tied",
+      "image_type": "statcard-quote",
+      "queued": true,
+      "topic": "Delegating security work to AI agents (Zeltser 5-class \u00d7 5-level framework)"
     }
   ]
 }
