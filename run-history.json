@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-03",
-      "voice": "army-aviation",
-      "cta": "1-peer-question",
-      "shape": "regulatory",
-      "image_type": "statcard-quote",
-      "queued": true,
-      "topic": "CISA 2030 strategy and the OT blind-trust problem"
-    },
-    {
       "date": "2026-11-04",
       "voice": "none",
       "cta": "3-practical-challenge",
@@ -269,6 +260,15 @@
       "image_type": "statcard-quote",
       "queued": true,
       "topic": "Delegating security work to AI agents (Zeltser 5-class \u00d7 5-level framework)"
+    },
+    {
+      "date": "2026-12-03",
+      "voice": "technical-diving",
+      "cta": "1-peer-question",
+      "shape": "vulnerability",
+      "image_type": "statcard-stat",
+      "queued": true,
+      "topic": "AI agents compressed ISP lateral movement to 13 minutes"
     }
   ]
 }
