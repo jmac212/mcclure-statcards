@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-02",
-  "iso_timestamp": "2026-12-02T12:12:03.888654Z",
+  "date": "2026-12-03",
+  "iso_timestamp": "2026-12-03T12:11:08.378894Z",
   "status": "queued",
   "anchor": {
-    "topic": "Delegating security work to AI agents (Zeltser 5-class \u00d7 5-level framework)",
-    "source": "Lenny Zeltser",
-    "source_url": "https://zeltser.com/delegating-security-to-ai-agents-tips",
-    "voice_marker": "army-aviation",
-    "cta_format": "5-war-story",
-    "shape": "leadership-tied",
-    "image_type": "statcard-quote",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261202-ai-agent-delegation.png"
+    "topic": "AI agents compressed ISP lateral movement to 13 minutes",
+    "source": "The Register",
+    "source_url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+    "voice_marker": "technical-diving",
+    "cta_format": "1-peer-question",
+    "shape": "vulnerability",
+    "image_type": "statcard-stat",
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261203-ai-agent-isp-13min.png"
   },
   "runner_up": {
-    "topic": "dormakaba physical access control vulns (CVE-2026-96426/96427)",
-    "source": "SEC Consult / Full Disclosure",
-    "source_url": "https://seclists.org/fulldisclosure/2026/Dec/13",
+    "topic": "House Democrats open AI-security investigations in January",
+    "source": "CyberScoop",
+    "source_url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/",
     "image_type": "unsplash",
-    "image_url": "https://images.unsplash.com/photo-1785682117346-4b114502e9b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjQzOTJ8MHwxfHNlYXJjaHwxfHxzZXJ2ZXIlMjByb29tJTIwZG9vciUyMGFjY2VzcyUyMGNvbnRyb2x8ZW58MHx8fHwxNzk2MjEzNDA2fDA&ixlib=rb-4.1.0&q=80&w=1080"
+    "image_url": "https://images.unsplash.com/photo-1520525003249-2b9cdda513bc"
   },
   "queue_depth": {
     "linkedin_days_out": 19.1,
