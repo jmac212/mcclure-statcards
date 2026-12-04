@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-04",
-      "voice": "none",
-      "cta": "3-practical-challenge",
-      "shape": "ai-risk",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "Binance $6.34B DPRK theft via fake recruiter + internal AI tool pivot"
-    },
-    {
       "date": "2026-11-05",
       "voice": "none",
       "cta": "4-request",
@@ -269,6 +260,15 @@
       "image_type": "statcard-stat",
       "queued": true,
       "topic": "AI agents compressed ISP lateral movement to 13 minutes"
+    },
+    {
+      "date": "2026-12-04",
+      "voice": "none",
+      "cta": "4-request",
+      "shape": "regulatory",
+      "image_type": "statcard-stat",
+      "queued": true,
+      "topic": "UK bans ransom payments for public sector + critical infrastructure"
     }
   ]
 }
