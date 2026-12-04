@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-03",
-  "iso_timestamp": "2026-12-03T12:11:08.378894Z",
+  "date": "2026-12-04",
+  "iso_timestamp": "2026-12-04T12:10:42.292089Z",
   "status": "queued",
   "anchor": {
-    "topic": "AI agents compressed ISP lateral movement to 13 minutes",
-    "source": "The Register",
-    "source_url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
-    "voice_marker": "technical-diving",
-    "cta_format": "1-peer-question",
-    "shape": "vulnerability",
+    "topic": "UK bans ransom payments for public sector + critical infrastructure",
+    "source": "Dark Reading",
+    "source_url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+    "voice_marker": "none",
+    "cta_format": "4-request",
+    "shape": "regulatory",
     "image_type": "statcard-stat",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261203-ai-agent-isp-13min.png"
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261204-uk-ransom-ban.png"
   },
   "runner_up": {
-    "topic": "House Democrats open AI-security investigations in January",
-    "source": "CyberScoop",
-    "source_url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/",
+    "topic": "How companies are organizing work around AI agents (OpenAI/Columbia/Wharton/Duke research)",
+    "source": "Harvard Business Review",
+    "source_url": "https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents",
     "image_type": "unsplash",
-    "image_url": "https://images.unsplash.com/photo-1520525003249-2b9cdda513bc"
+    "image_url": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjQzOTJ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwY29sbGFib3JhdGlvbiUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzk2Mzg2MTU3fDA&ixlib=rb-4.1.0&q=80&w=1080"
   },
   "queue_depth": {
     "linkedin_days_out": 19.1,
