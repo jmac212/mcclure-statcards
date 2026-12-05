@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-05",
-      "voice": "none",
-      "cta": "4-request",
-      "shape": "single-breach",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "Storm-2603 fileless SharePoint breach via ToolShell (CVE-2025-53770)"
-    },
-    {
       "date": "2026-11-06",
       "voice": "broadcast",
       "cta": "3-practical-challenge",
@@ -269,6 +260,15 @@
       "image_type": "statcard-stat",
       "queued": true,
       "topic": "UK bans ransom payments for public sector + critical infrastructure"
+    },
+    {
+      "date": "2026-12-05",
+      "voice": "none",
+      "cta": "2-prediction",
+      "shape": "single-breach",
+      "image_type": "statcard-stat",
+      "queued": true,
+      "topic": "OpenEMR actively exploited within 24 hours of disclosure (KEV gap exposed)"
     }
   ]
 }
