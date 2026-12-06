@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-06",
-      "voice": "broadcast",
-      "cta": "3-practical-challenge",
-      "shape": "leadership-tied",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "FBI/CISA joint advisory on grocer freezer hacking spree \u2014 exposed OT"
-    },
-    {
       "date": "2026-11-07",
       "voice": "technical-diving",
       "cta": "2-prediction",
@@ -269,6 +260,15 @@
       "image_type": "statcard-stat",
       "queued": true,
       "topic": "OpenEMR actively exploited within 24 hours of disclosure (KEV gap exposed)"
+    },
+    {
+      "date": "2026-12-06",
+      "voice": "technical-diving",
+      "cta": "3-practical-challenge",
+      "shape": "other",
+      "image_type": "statcard-stat",
+      "queued": true,
+      "topic": "Post-quantum migration timeline compresses (Chrome deprecates ECDSA P-256 CA keys Mar 2027; federal PQC target 2035 to 2030)"
     }
   ]
 }
