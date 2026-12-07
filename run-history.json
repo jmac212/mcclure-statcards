@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-07",
-      "voice": "technical-diving",
-      "cta": "2-prediction",
-      "shape": "geopolitics",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "UK $800M cyber + AI sovereignty push after Anthropic export freeze"
-    },
-    {
       "date": "2026-11-08",
       "voice": "none",
       "cta": "5-war-story",
@@ -269,6 +260,15 @@
       "image_type": "statcard-stat",
       "queued": true,
       "topic": "Post-quantum migration timeline compresses (Chrome deprecates ECDSA P-256 CA keys Mar 2027; federal PQC target 2035 to 2030)"
+    },
+    {
+      "date": "2026-12-07",
+      "voice": "broadcast",
+      "cta": "2-prediction",
+      "shape": "ai-risk",
+      "image_type": "statcard-quote",
+      "queued": true,
+      "topic": "NVIDIA GPU driver flaw pivoted to NHN Cloud hypervisors at South Korea National AI Data Center"
     }
   ]
 }
