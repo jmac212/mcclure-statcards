@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-08",
-      "voice": "none",
-      "cta": "5-war-story",
-      "shape": "synthesis",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "Hacking epidemic foothills: fridges, Binance, Kyiv \u2014 AI vuln delta"
-    },
-    {
       "date": "2026-11-09",
       "voice": "army-aviation",
       "cta": "1-peer-question",
@@ -269,6 +260,15 @@
       "image_type": "statcard-quote",
       "queued": true,
       "topic": "NVIDIA GPU driver flaw pivoted to NHN Cloud hypervisors at South Korea National AI Data Center"
+    },
+    {
+      "date": "2026-12-08",
+      "voice": "army-aviation",
+      "cta": "5-war-story",
+      "shape": "leadership-tied",
+      "image_type": "statcard-quote",
+      "queued": true,
+      "topic": "FBI Artex PSA \u2014 automated containment is a leadership decision, not a tooling one"
     }
   ]
 }
