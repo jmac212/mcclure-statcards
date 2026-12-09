@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-09",
-      "voice": "army-aviation",
-      "cta": "1-peer-question",
-      "shape": "vulnerability",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "Cr\u00e9dit Mutuel Ark\u00e9a \u20ac100M theft via third-party supplier platform"
-    },
-    {
       "date": "2026-11-10",
       "voice": "technical-diving",
       "cta": "4-request",
@@ -269,6 +260,15 @@
       "image_type": "statcard-quote",
       "queued": true,
       "topic": "FBI Artex PSA \u2014 automated containment is a leadership decision, not a tooling one"
+    },
+    {
+      "date": "2026-12-09",
+      "voice": "technical-diving",
+      "cta": "1-peer-question",
+      "shape": "vulnerability",
+      "image_type": "text-only",
+      "queued": true,
+      "topic": "Microsoft Dec 2026 Patch Tuesday \u2014 unpatched Exchange OWA zero-day CVE-2026-145693; 2016/2019 declared permanently vulnerable"
     }
   ]
 }
