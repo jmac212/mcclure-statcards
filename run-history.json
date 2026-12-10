@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-10",
-      "voice": "technical-diving",
-      "cta": "4-request",
-      "shape": "regulatory",
-      "image_type": "statcard-quote",
-      "queued": true,
-      "topic": "Trump picks Palantir CISO LoSapio to lead CISA"
-    },
-    {
       "date": "2026-11-11",
       "voice": "none",
       "cta": "2-prediction",
@@ -269,6 +260,15 @@
       "image_type": "text-only",
       "queued": true,
       "topic": "Microsoft Dec 2026 Patch Tuesday \u2014 unpatched Exchange OWA zero-day CVE-2026-145693; 2016/2019 declared permanently vulnerable"
+    },
+    {
+      "date": "2026-12-10",
+      "voice": "broadcast",
+      "cta": "4-request",
+      "shape": "synthesis",
+      "image_type": "statcard-stat",
+      "queued": true,
+      "topic": "NemesIIS (CVE-2026-142748) weaponized three minutes after patch disclosure; 2.2M IIS hosts exposed"
     }
   ]
 }
