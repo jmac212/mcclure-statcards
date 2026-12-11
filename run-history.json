@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-11",
-      "voice": "none",
-      "cta": "2-prediction",
-      "shape": "ai-risk",
-      "image_type": "statcard-quote",
-      "queued": true,
-      "topic": "Citrus Ransomware uses LLM-generated PowerShell against enterprise victims"
-    },
-    {
       "date": "2026-11-12",
       "voice": "army-aviation",
       "cta": "3-practical-challenge",
@@ -269,6 +260,15 @@
       "image_type": "statcard-stat",
       "queued": true,
       "topic": "NemesIIS (CVE-2026-142748) weaponized three minutes after patch disclosure; 2.2M IIS hosts exposed"
+    },
+    {
+      "date": "2026-12-11",
+      "voice": "army-aviation",
+      "cta": "3-practical-challenge",
+      "shape": "geopolitics",
+      "image_type": "statcard-quote",
+      "queued": true,
+      "topic": "Chinese-linked hackers hit Cyber Command; DoD software factories (Platform One, Cloud One, Big Bang) pulled offline"
     }
   ]
 }
