@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-13",
-      "voice": "broadcast",
-      "cta": "1-peer-question",
-      "shape": "other",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "BlackNevas destroys a virtualization estate without a single CVE"
-    },
-    {
       "date": "2026-11-14",
       "voice": "none",
       "cta": "5-war-story",
@@ -269,6 +260,15 @@
       "image_type": "statcard-stat",
       "queued": true,
       "topic": "CISA CDM program shipped untested cyber tools to 96 federal agencies (DHS IG)"
+    },
+    {
+      "date": "2026-12-13",
+      "voice": "none",
+      "cta": "3-practical-challenge",
+      "shape": "single-breach",
+      "image_type": "statcard-stat",
+      "queued": true,
+      "topic": "KAZU ransomware arrest; ManageMyHealth 99,416 record breach"
     }
   ]
 }
