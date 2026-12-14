@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-14",
-      "voice": "none",
-      "cta": "5-war-story",
-      "shape": "geopolitics",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "FBI disrupts North Korean 00M FaceStealer crypto theft"
-    },
-    {
       "date": "2026-11-15",
       "voice": "none",
       "cta": "3-practical-challenge",
@@ -269,6 +260,15 @@
       "image_type": "statcard-stat",
       "queued": true,
       "topic": "KAZU ransomware arrest; ManageMyHealth 99,416 record breach"
+    },
+    {
+      "date": "2026-12-14",
+      "voice": "none",
+      "cta": "5-war-story",
+      "shape": "other",
+      "image_type": "statcard-quote",
+      "queued": true,
+      "topic": "Cross-tenant cloud: the External layer pattern underneath ExtraReplica, BrokenSesame, AttachMe, Azurescape"
     }
   ]
 }
