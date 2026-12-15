@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-15",
-      "voice": "none",
-      "cta": "3-practical-challenge",
-      "shape": "vulnerability",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "CISA adds two actively-exploited CVEs to KEV (Check Point + UnrealIRCd)"
-    },
-    {
       "date": "2026-11-16",
       "voice": "army-aviation",
       "cta": "4-request",
@@ -269,6 +260,15 @@
       "image_type": "statcard-quote",
       "queued": true,
       "topic": "Cross-tenant cloud: the External layer pattern underneath ExtraReplica, BrokenSesame, AttachMe, Azurescape"
+    },
+    {
+      "date": "2026-12-15",
+      "voice": "none",
+      "cta": "1-peer-question",
+      "shape": "leadership-tied",
+      "image_type": "statcard-stat",
+      "queued": true,
+      "topic": "Exploit Wednesday: 24-hour patch cadence (CVE-2026-142748)"
     }
   ]
 }
