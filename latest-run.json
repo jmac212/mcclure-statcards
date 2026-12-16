@@ -1,29 +1,29 @@
 {
   "date": "2026-12-16",
-  "iso_timestamp": "2026-12-16T12:11:08.326913Z",
+  "iso_timestamp": "2026-12-16T14:58:01.901664Z",
   "status": "queued",
   "anchor": {
-    "topic": "OpenAI dynamic weird machine programming: GPT-6 Cyber completes a broken NGINX exploit mid-run",
-    "source": "The Register",
-    "source_url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
-    "voice_marker": "broadcast-critical-infrastructure",
-    "cta_format": "4-request",
-    "shape": "ai-risk",
-    "image_type": "photo-question",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261216-weird-machine-exploits.png",
-    "photo_key": "web-source-code"
+    "topic": "VMware vCenter auth bypass CVE-2026-123903: patching does not remove rogue admins or stolen keys",
+    "source": "SecurityWeek",
+    "source_url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+    "voice_marker": "none",
+    "cta_format": "3-practical-challenge",
+    "shape": "vulnerability",
+    "image_type": "photo-stat",
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261216-vcenter-directory-dump.png",
+    "photo_key": "software-development"
   },
   "runner_up": {
-    "topic": "M&A cyber due diligence: Maersk inherited legacy system breach four years post-close",
-    "source": "CyberScoop",
-    "source_url": "https://cyberscoop.com/mergers-acquisitions-cybersecurity-due-diligence-inherited-risk-opinion/",
+    "topic": "SAP NetWeaver forged SAML logins CVE-2026-120017",
+    "source": "SecurityWeek",
+    "source_url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks",
     "image_type": "photo-question",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/runner-20261216-ma-attack-surface.png",
-    "photo_key": "industrial-wires"
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/runner-20261216-sap-forged-logins.png",
+    "photo_key": "padlock-chain"
   },
   "queue_depth": {
-    "linkedin_days_out": 20.1,
-    "twitter_days_out": 17.1
+    "linkedin_days_out": 21.0,
+    "twitter_days_out": 18.0
   },
   "alert": null
 }
