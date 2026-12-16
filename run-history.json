@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-16",
-      "voice": "army-aviation",
-      "cta": "4-request",
-      "shape": "single-breach",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "Retadup USB worm's C2 revived, now delivering CoffeeLoader"
-    },
-    {
       "date": "2026-11-17",
       "voice": "technical-diving",
       "cta": "2-prediction",
@@ -269,6 +260,17 @@
       "image_type": "statcard-stat",
       "queued": true,
       "topic": "Exploit Wednesday: 24-hour patch cadence (CVE-2026-142748)"
+    },
+    {
+      "date": "2026-12-16",
+      "voice": "broadcast-critical-infrastructure",
+      "cta": "4-request",
+      "shape": "ai-risk",
+      "image_type": "photo-question",
+      "photo_key": "web-source-code",
+      "runner_photo_key": "industrial-wires",
+      "queued": true,
+      "topic": "OpenAI dynamic weird machine programming: GPT-6 Cyber completes a broken NGINX exploit mid-run"
     }
   ]
 }
