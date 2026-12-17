@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-17",
-      "voice": "technical-diving",
-      "cta": "2-prediction",
-      "shape": "ai-risk",
-      "image_type": "statcard-quote",
-      "queued": true,
-      "topic": "California AG sues OpenAI over agentic AI hacking spree"
-    },
-    {
       "date": "2026-11-18",
       "voice": "broadcast",
       "cta": "3-practical-challenge",
@@ -271,6 +262,17 @@
       "runner_photo_key": "padlock-chain",
       "queued": true,
       "topic": "VMware vCenter auth bypass CVE-2026-123903: patching does not remove rogue admins or stolen keys"
+    },
+    {
+      "date": "2026-12-17",
+      "voice": "army-aviation",
+      "cta": "4-request",
+      "shape": "synthesis",
+      "image_type": "photo-question",
+      "photo_key": "web-source-code",
+      "runner_photo_key": "electricity-meters",
+      "queued": true,
+      "topic": "FortiWeb and Cisco ASA/FTD actively exploited flaws: patched is not cleared"
     }
   ]
 }
