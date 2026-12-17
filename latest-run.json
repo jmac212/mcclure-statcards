@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-16",
-  "iso_timestamp": "2026-12-16T14:58:01.901664Z",
+  "date": "2026-12-17",
+  "iso_timestamp": "2026-12-17T12:06:48.273525Z",
   "status": "queued",
   "anchor": {
-    "topic": "VMware vCenter auth bypass CVE-2026-123903: patching does not remove rogue admins or stolen keys",
-    "source": "SecurityWeek",
-    "source_url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-    "voice_marker": "none",
-    "cta_format": "3-practical-challenge",
-    "shape": "vulnerability",
-    "image_type": "photo-stat",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261216-vcenter-directory-dump.png",
-    "photo_key": "software-development"
+    "topic": "FortiWeb and Cisco ASA/FTD actively exploited flaws: patched is not cleared",
+    "source": "The Hacker News",
+    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "voice_marker": "army-aviation",
+    "cta_format": "4-request",
+    "shape": "synthesis",
+    "image_type": "photo-question",
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261217-edge-device-hunt.png",
+    "photo_key": "web-source-code"
   },
   "runner_up": {
-    "topic": "SAP NetWeaver forged SAML logins CVE-2026-120017",
-    "source": "SecurityWeek",
-    "source_url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks",
+    "topic": "ESET RandReaper UEFI wiper hits Israeli firm",
+    "source": "CyberScoop",
+    "source_url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned",
     "image_type": "photo-question",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/runner-20261216-sap-forged-logins.png",
-    "photo_key": "padlock-chain"
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/runner-20261217-randreaper-wiper.png",
+    "photo_key": "electricity-meters"
   },
   "queue_depth": {
-    "linkedin_days_out": 21.0,
-    "twitter_days_out": 18.0
+    "linkedin_days_out": 6.0,
+    "twitter_days_out": 6.0
   },
   "alert": null
 }
