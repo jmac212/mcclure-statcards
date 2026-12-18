@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-18",
-      "voice": "broadcast",
-      "cta": "3-practical-challenge",
-      "shape": "synthesis",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "Optimizely A/B platform compromised, 178 top sites served malware"
-    },
-    {
       "date": "2026-11-19",
       "voice": "none",
       "cta": "1-peer-question",
@@ -273,6 +264,17 @@
       "runner_photo_key": "electricity-meters",
       "queued": true,
       "topic": "FortiWeb and Cisco ASA/FTD actively exploited flaws: patched is not cleared"
+    },
+    {
+      "date": "2026-12-18",
+      "voice": "none",
+      "cta": "2-prediction",
+      "shape": "ai-risk",
+      "image_type": "photo-question",
+      "photo_key": "shipping-containers",
+      "runner_photo_key": "transmission-tower",
+      "queued": true,
+      "topic": "Candiru BadFriend zero-click WeChat exploit chain, LLM-assisted"
     }
   ]
 }
