@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-17",
-  "iso_timestamp": "2026-12-17T12:06:48.273525Z",
+  "date": "2026-12-18",
+  "iso_timestamp": "2026-12-18T12:07:02.512347Z",
   "status": "queued",
   "anchor": {
-    "topic": "FortiWeb and Cisco ASA/FTD actively exploited flaws: patched is not cleared",
-    "source": "The Hacker News",
-    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-    "voice_marker": "army-aviation",
-    "cta_format": "4-request",
-    "shape": "synthesis",
+    "topic": "Candiru BadFriend zero-click WeChat exploit chain, LLM-assisted",
+    "source": "The Register",
+    "source_url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
+    "voice_marker": "none",
+    "cta_format": "2-prediction",
+    "shape": "ai-risk",
     "image_type": "photo-question",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261217-edge-device-hunt.png",
-    "photo_key": "web-source-code"
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261218-wechat-exploit.png",
+    "photo_key": "shipping-containers"
   },
   "runner_up": {
-    "topic": "ESET RandReaper UEFI wiper hits Israeli firm",
-    "source": "CyberScoop",
-    "source_url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned",
+    "topic": "Barracuda ESG CVE-2026-151754 zero-day exploited",
+    "source": "BleepingComputer",
+    "source_url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks",
     "image_type": "photo-question",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/runner-20261217-randreaper-wiper.png",
-    "photo_key": "electricity-meters"
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/runner-20261218-barracuda-esg.png",
+    "photo_key": "transmission-tower"
   },
   "queue_depth": {
     "linkedin_days_out": 6.0,
