@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-19",
-      "voice": "none",
-      "cta": "1-peer-question",
-      "shape": "other",
-      "image_type": "statcard-quote",
-      "queued": true,
-      "topic": "Russia Cold Relic APT turns one cloud breach into trusted-partner attack"
-    },
-    {
       "date": "2026-11-20",
       "voice": "army-aviation",
       "cta": "5-war-story",
@@ -275,6 +266,17 @@
       "runner_photo_key": "transmission-tower",
       "queued": true,
       "topic": "Candiru BadFriend zero-click WeChat exploit chain, LLM-assisted"
+    },
+    {
+      "date": "2026-12-19",
+      "voice": "none",
+      "cta": "3-practical-challenge",
+      "shape": "single-breach",
+      "image_type": "photo-question",
+      "photo_key": "library-shelves",
+      "runner_photo_key": "server-racks-dark",
+      "queued": true,
+      "topic": "1Password breach started with a fake job interview"
     }
   ]
 }
