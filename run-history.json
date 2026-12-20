@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-20",
-      "voice": "army-aviation",
-      "cta": "5-war-story",
-      "shape": "regulatory",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "National Cyber Director Sean Cairncross out; federal cyber leadership vacuum"
-    },
-    {
       "date": "2026-11-21",
       "voice": "technical-diving",
       "cta": "3-practical-challenge",
@@ -277,6 +268,17 @@
       "runner_photo_key": "server-racks-dark",
       "queued": true,
       "topic": "1Password breach started with a fake job interview"
+    },
+    {
+      "date": "2026-12-20",
+      "voice": "broadcast-critical-infrastructure",
+      "cta": "1-peer-question",
+      "shape": "other",
+      "image_type": "photo-question",
+      "photo_key": "satellite-dish",
+      "runner_photo_key": "network-cable",
+      "queued": true,
+      "topic": "DOJ emergency alert platform breached via NemesIIS two days after patch"
     }
   ]
 }
