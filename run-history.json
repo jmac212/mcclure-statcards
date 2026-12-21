@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-21",
-      "voice": "technical-diving",
-      "cta": "3-practical-challenge",
-      "shape": "geopolitics",
-      "image_type": "statcard-quote",
-      "queued": true,
-      "topic": "ARMORY CASTLE exploits VMware vCenter zero-day CVE-2026-123890 (Golden SAML)"
-    },
-    {
       "date": "2026-11-22",
       "voice": "none",
       "cta": "4-request",
@@ -279,6 +270,17 @@
       "runner_photo_key": "network-cable",
       "queued": true,
       "topic": "DOJ emergency alert platform breached via NemesIIS two days after patch"
+    },
+    {
+      "date": "2026-12-21",
+      "voice": "none",
+      "cta": "2-prediction",
+      "shape": "geopolitics",
+      "image_type": "text-only",
+      "photo_key": "control-room-monitors",
+      "runner_photo_key": "web-source-code",
+      "queued": false,
+      "topic": "North Korea TraderTraitor fake company CITA Lab targets DevOps engineers"
     }
   ]
 }
