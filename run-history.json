@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-22",
-      "voice": "none",
-      "cta": "4-request",
-      "shape": "single-breach",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "FBI investigating apparent hack of NCIC database"
-    },
-    {
       "date": "2026-11-23",
       "voice": "none",
       "cta": "2-prediction",
@@ -281,6 +272,17 @@
       "runner_photo_key": "web-source-code",
       "queued": false,
       "topic": "North Korea TraderTraitor fake company CITA Lab targets DevOps engineers"
+    },
+    {
+      "date": "2026-12-22",
+      "voice": "none",
+      "cta": "3-practical-challenge",
+      "shape": "vulnerability",
+      "image_type": "photo-question",
+      "photo_key": "phone-silhouette",
+      "runner_photo_key": "document-stack",
+      "queued": true,
+      "topic": "Apple MobileBackup zero-day CVE-2026-145459 exploited in targeted attacks"
     }
   ]
 }
