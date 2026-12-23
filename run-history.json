@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-23",
-      "voice": "none",
-      "cta": "2-prediction",
-      "shape": "ai-risk",
-      "image_type": "statcard-quote",
-      "queued": true,
-      "topic": "AI-assisted vuln discovery: non-expert found CVSS 8.8 WordPress plugin bug in 6 hours"
-    },
-    {
       "date": "2026-11-24",
       "voice": "broadcast",
       "cta": "3-practical-challenge",
@@ -283,6 +274,17 @@
       "runner_photo_key": "document-stack",
       "queued": true,
       "topic": "Apple MobileBackup zero-day CVE-2026-145459 exploited in targeted attacks"
+    },
+    {
+      "date": "2026-12-23",
+      "voice": "none",
+      "cta": "2-prediction",
+      "shape": "regulatory",
+      "image_type": "photo-question",
+      "photo_key": "ransom-lock",
+      "runner_photo_key": "office-building-night",
+      "queued": true,
+      "topic": "ShinyHunters leaders indicted: $30M+ extortion demands, deletion promises not kept"
     }
   ]
 }
