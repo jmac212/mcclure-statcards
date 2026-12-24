@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-24",
-      "voice": "broadcast",
-      "cta": "3-practical-challenge",
-      "shape": "vulnerability",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "Cisco + OpenAI release Shirudo: eBPF compensating controls for the patchpocalypse"
-    },
-    {
       "date": "2026-11-25",
       "voice": "army-aviation",
       "cta": "1-peer-question",
@@ -285,6 +276,17 @@
       "runner_photo_key": "office-building-night",
       "queued": true,
       "topic": "ShinyHunters leaders indicted: $30M+ extortion demands, deletion promises not kept"
+    },
+    {
+      "date": "2026-12-24",
+      "voice": "none",
+      "cta": "4-request",
+      "shape": "ai-risk",
+      "image_type": "photo-question",
+      "photo_key": "ai-circuit",
+      "runner_photo_key": "meeting-boardroom",
+      "queued": true,
+      "topic": "Ivanti ITSM breach: stolen integration secrets used against Microsoft 365 tenants (Storm-3429, AI-assisted)"
     }
   ]
 }
