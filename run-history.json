@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-25",
-      "voice": "army-aviation",
-      "cta": "1-peer-question",
-      "shape": "leadership-tied",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "Cyber insurance AI divide \u2014 haves vs. have-nots and the end of underwriting-only"
-    },
-    {
       "date": "2026-11-26",
       "voice": "broadcast",
       "cta": "5-war-story",
@@ -287,6 +278,17 @@
       "runner_photo_key": "meeting-boardroom",
       "queued": true,
       "topic": "Ivanti ITSM breach: stolen integration secrets used against Microsoft 365 tenants (Storm-3429, AI-assisted)"
+    },
+    {
+      "date": "2026-12-25",
+      "voice": "none",
+      "cta": "3-practical-challenge",
+      "shape": "single-breach",
+      "image_type": "photo-question",
+      "photo_key": "cloud-sky",
+      "runner_photo_key": "archive-box",
+      "queued": true,
+      "topic": "ScyllaDB Cloud breach: SSRF to production in 17 hours"
     }
   ]
 }
