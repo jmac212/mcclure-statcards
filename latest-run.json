@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-25",
-  "iso_timestamp": "2026-12-25T12:06:33.945026Z",
+  "date": "2026-12-26",
+  "iso_timestamp": "2026-12-26T12:06:39.147875Z",
   "status": "queued",
   "anchor": {
-    "topic": "ScyllaDB Cloud breach: SSRF to production in 17 hours",
-    "source": "SecurityWeek",
-    "source_url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+    "topic": "Eclypsium InfraTrust: exploited edge-device flaws, 15 of 22 KEV adds tied to AI-agent campaigns",
+    "source": "BleepingComputer",
+    "source_url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks",
     "voice_marker": "none",
-    "cta_format": "3-practical-challenge",
-    "shape": "single-breach",
-    "image_type": "photo-question",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261225-scylladb-cicd.png",
-    "photo_key": "cloud-sky"
+    "cta_format": "1-peer-question",
+    "shape": "synthesis",
+    "image_type": "photo-stat",
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261226-edge-kev-ai.png",
+    "photo_key": "fiber-optic"
   },
   "runner_up": {
-    "topic": "PaperCut NG/MF AI-assisted exploitation, 24-48h patch weaponization",
+    "topic": "Unpatched Windows SMB 3.1.1 AES-GMAC flaw CVE-2026-126983",
     "source": "BleepingComputer",
-    "source_url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+    "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
     "image_type": "photo-question",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/runner-20261225-papercut-exposure.png",
-    "photo_key": "archive-box"
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/runner-20261226-smb-gmac.png",
+    "photo_key": "web-source-code"
   },
   "queue_depth": {
     "linkedin_days_out": 6.0,
