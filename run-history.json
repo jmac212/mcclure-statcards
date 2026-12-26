@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-26",
-      "voice": "broadcast",
-      "cta": "5-war-story",
-      "shape": "regulatory",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "CISA KEV +10 \u2014 5 Mitel MiCollab CVEs in a single day"
-    },
-    {
       "date": "2026-11-27",
       "voice": "none",
       "cta": "3-practical-challenge",
@@ -289,6 +280,17 @@
       "runner_photo_key": "archive-box",
       "queued": true,
       "topic": "ScyllaDB Cloud breach: SSRF to production in 17 hours"
+    },
+    {
+      "date": "2026-12-26",
+      "voice": "none",
+      "cta": "1-peer-question",
+      "shape": "synthesis",
+      "image_type": "photo-stat",
+      "photo_key": "fiber-optic",
+      "runner_photo_key": "web-source-code",
+      "queued": true,
+      "topic": "Eclypsium InfraTrust: exploited edge-device flaws, 15 of 22 KEV adds tied to AI-agent campaigns"
     }
   ]
 }
