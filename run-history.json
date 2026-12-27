@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-27",
-      "voice": "none",
-      "cta": "3-practical-challenge",
-      "shape": "geopolitics",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "Microsoft ARTEX: China & N Korea nation-state crews using open-source agentic AI framework to reach privileged access in minutes"
-    },
-    {
       "date": "2026-11-28",
       "voice": "army-aviation",
       "cta": "4-request",
@@ -291,6 +282,17 @@
       "runner_photo_key": "web-source-code",
       "queued": true,
       "topic": "Eclypsium InfraTrust: exploited edge-device flaws, 15 of 22 KEV adds tied to AI-agent campaigns"
+    },
+    {
+      "date": "2026-12-27",
+      "voice": "Army Aviation",
+      "cta": "4-request",
+      "shape": "other",
+      "image_type": "photo-question",
+      "photo_key": "software-development",
+      "runner_photo_key": "brass-key",
+      "queued": true,
+      "topic": "Root backdoor in Debian/Ubuntu anacron (CVE-2026-159651)"
     }
   ]
 }
