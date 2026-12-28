@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-27",
-  "iso_timestamp": "2026-12-27T12:06:41.543730Z",
+  "date": "2026-12-28",
+  "iso_timestamp": "2026-12-28T12:07:12.925018Z",
   "status": "queued",
   "anchor": {
-    "topic": "Root backdoor in Debian/Ubuntu anacron (CVE-2026-159651)",
+    "topic": "HaloPSA unauthenticated RCE (Halo2Shell): hosted platform pulled offline",
     "source": "The Hacker News",
-    "source_url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-    "voice_marker": "Army Aviation",
-    "cta_format": "4-request",
-    "shape": "other",
+    "source_url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "voice_marker": "none",
+    "cta_format": "3-practical-challenge",
+    "shape": "vulnerability",
     "image_type": "photo-question",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261227-anacron-backdoor.png",
-    "photo_key": "software-development"
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261228-halopsa-exploit.png",
+    "photo_key": "shipping-containers"
   },
   "runner_up": {
-    "topic": "Coinbase deposit-processing bug exploited",
-    "source": "The Hacker News",
-    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "topic": "Blackboard LMS breach via SSO configuration issue, global outage",
+    "source": "SecurityWeek",
+    "source_url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage",
     "image_type": "photo-question",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/runner-20261227-coinbase-deposit.png",
-    "photo_key": "brass-key"
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/runner-20261228-blackboard-sso.png",
+    "photo_key": "smoke-fire"
   },
   "queue_depth": {
     "linkedin_days_out": 7.0,
