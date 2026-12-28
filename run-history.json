@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-28",
-      "voice": "army-aviation",
-      "cta": "4-request",
-      "shape": "single-breach",
-      "image_type": "unsplash",
-      "queued": true,
-      "topic": "US Air Force Cloud One breach \u2014 attackers reached the platform control plane"
-    },
-    {
       "date": "2026-11-29",
       "voice": "technical-diving",
       "cta": "2-prediction",
@@ -293,6 +284,17 @@
       "runner_photo_key": "brass-key",
       "queued": true,
       "topic": "Root backdoor in Debian/Ubuntu anacron (CVE-2026-159651)"
+    },
+    {
+      "date": "2026-12-28",
+      "voice": "none",
+      "cta": "3-practical-challenge",
+      "shape": "vulnerability",
+      "image_type": "photo-question",
+      "photo_key": "shipping-containers",
+      "runner_photo_key": "smoke-fire",
+      "queued": true,
+      "topic": "HaloPSA unauthenticated RCE (Halo2Shell): hosted platform pulled offline"
     }
   ]
 }
