@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-11-29",
-      "voice": "technical-diving",
-      "cta": "2-prediction",
-      "shape": "ai-risk",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "AI crypto bombshell may collapse PQC migration timeline"
-    },
-    {
       "date": "2026-11-30",
       "voice": "army-aviation",
       "cta": "3-practical-challenge",
@@ -295,6 +286,17 @@
       "runner_photo_key": "smoke-fire",
       "queued": true,
       "topic": "HaloPSA unauthenticated RCE (Halo2Shell): hosted platform pulled offline"
+    },
+    {
+      "date": "2026-12-29",
+      "voice": "none",
+      "cta": "2-prediction",
+      "shape": "leadership-tied",
+      "image_type": "photo-question",
+      "photo_key": "library-shelves",
+      "runner_photo_key": "power-plant",
+      "queued": true,
+      "topic": "Citrix Endpoint Management cloud breach via KEV-listed Apache Axis flaw (CVE-2026-90436)"
     }
   ]
 }
