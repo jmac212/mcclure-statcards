@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-29",
-  "iso_timestamp": "2026-12-29T12:07:14.727153Z",
+  "date": "2026-12-30",
+  "iso_timestamp": "2026-12-30T12:07:46.984712Z",
   "status": "queued",
   "anchor": {
-    "topic": "Citrix Endpoint Management cloud breach via KEV-listed Apache Axis flaw (CVE-2026-90436)",
+    "topic": "Google Gemini 4 model code stolen from cloud test environment via employee credential",
     "source": "The Hacker News",
-    "source_url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-    "voice_marker": "none",
-    "cta_format": "2-prediction",
-    "shape": "leadership-tied",
+    "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "voice_marker": "Technical diving",
+    "cta_format": "1-peer-question",
+    "shape": "ai-risk",
     "image_type": "photo-question",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261229-vendor-credential-rotation-b.png",
-    "photo_key": "library-shelves"
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/anchor-20261230-gemini-test-env.png",
+    "photo_key": "server-racks-dark"
   },
   "runner_up": {
-    "topic": "SonicWall SMA1000 auth bypass CVE-2026-152654 added to CISA KEV",
-    "source": "BleepingComputer",
-    "source_url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
+    "topic": "Ansible Galaxy registry breached Dec 7, offline since Dec 26",
+    "source": "The Next Web (Lava)",
+    "source_url": "https://thenextweb.com/news/ansible-galaxy-breach-lava-security-red-hat-offline",
     "image_type": "photo-question",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/runner-20261229-sonicwall-sma1000.png",
-    "photo_key": "power-plant"
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2026/12/runner-20261230-ansible-galaxy.png",
+    "photo_key": "web-source-code"
   },
   "queue_depth": {
-    "linkedin_days_out": 5.0,
-    "twitter_days_out": 5.0
+    "linkedin_days_out": 6.0,
+    "twitter_days_out": 6.0
   },
   "alert": null
 }
