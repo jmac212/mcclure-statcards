@@ -1,37 +1,37 @@
 {
-  "date": "2027-01-01",
-  "iso_timestamp": "2027-01-01T12:07:38.398635Z",
+  "date": "2027-01-02",
+  "iso_timestamp": "2027-01-02T12:07:55.119695Z",
   "status": "queued",
   "anchor": {
-    "topic": "d0wnp0ur iOS 27 Safari exploit kit (CVE-2026-132519) used 14 hours after PoC",
-    "source": "CyberScoop",
-    "source_url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify",
+    "topic": "Foxit Admin Console breach: vendor-held Entra client secrets used across 100 tenants",
+    "source": "The Hacker News",
+    "source_url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
     "voice_marker": "none",
-    "cta_format": "2-prediction",
-    "shape": "vulnerability",
+    "cta_format": "3-practical-challenge",
+    "shape": "identity-credential",
     "image_type": "photo-question",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2027/01/anchor-20270101-ios-exploit-kit.png",
-    "photo_key": "phone-silhouette"
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2027/01/anchor-20270102-foxit-secrets.png",
+    "photo_key": "fingerprint-scanner"
   },
   "runner_up": {
-    "topic": "ZeroTier breach via suspected zero-day in Legacy Central",
-    "source": "The Hacker News",
-    "source_url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "topic": "NSA/CISA name four cryptographic algorithm groups for priority replacement",
+    "source": "Hackread",
+    "source_url": "https://hackread.com/nsa-cisa-cryptographic-algorithm-priority-replacement",
     "image_type": "photo-question",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2027/01/runner-20270101-zerotier-breach.png",
-    "photo_key": "transmission-tower"
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2027/01/runner-20270102-crypto-replace.png",
+    "photo_key": "padlock-chain"
   },
   "bonus": {
-    "topic": "Zoho breach via social-engineered employee accounts",
-    "source": "BleepingComputer",
-    "source_url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
+    "topic": "OMPLocker: AI agents run ransomware against Indian GovTech supplier via default logins",
+    "source": "SOCRadar",
+    "source_url": "https://socradar.io/research/omplocker-ai-agents-ransomware-indian-govtech-supplier/",
     "image_type": "photo-question",
-    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2027/01/bonus-20270101-zoho-breach.png",
-    "photo_key": "keyboard-dark"
+    "image_url": "https://raw.githubusercontent.com/jmac212/mcclure-statcards/main/statcards/2027/01/bonus-20270102-omplocker.png",
+    "photo_key": "emergency-lights"
   },
   "queue_depth": {
-    "linkedin_days_out": 6.0,
-    "twitter_days_out": 6.0
+    "linkedin_days_out": 8.0,
+    "twitter_days_out": 8.0
   },
   "alert": null
 }
