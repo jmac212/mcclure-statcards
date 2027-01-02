@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-12-03",
-      "voice": "technical-diving",
-      "cta": "1-peer-question",
-      "shape": "vulnerability",
-      "image_type": "statcard-stat",
-      "queued": true,
-      "topic": "AI agents compressed ISP lateral movement to 13 minutes"
-    },
-    {
       "date": "2026-12-04",
       "voice": "none",
       "cta": "4-request",
@@ -305,6 +296,18 @@
       "bonus_photo_key": "keyboard-dark",
       "queued": true,
       "topic": "d0wnp0ur iOS 27 Safari exploit kit (CVE-2026-132519) used 14 hours after PoC"
+    },
+    {
+      "date": "2027-01-02",
+      "voice": "none",
+      "cta": "3-practical-challenge",
+      "shape": "identity-credential",
+      "image_type": "photo-question",
+      "photo_key": "fingerprint-scanner",
+      "runner_photo_key": "padlock-chain",
+      "bonus_photo_key": "emergency-lights",
+      "queued": true,
+      "topic": "Foxit Admin Console breach: vendor-held Entra client secrets used across 100 tenants"
     }
   ]
 }
